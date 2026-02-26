@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "京东9积分汽车小保养自动兑换",
+  "version": "1.0",
+  "permissions": ["tabs", "scripting", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://m-sep.jd.com/*"], 
+      "js": ["content.js"],
+      "run_at": "document_end" 
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html" 
+  },
+  "host_permissions": ["https://m-sep.jd.com/*"]
+}

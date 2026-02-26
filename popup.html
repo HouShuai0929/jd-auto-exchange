@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>京东9积分汽车小保养自动兑换</title>
+    <style>
+        body {
+            width: 300px;
+            padding: 15px;
+            font-family: Arial, sans-serif;
+        }
+        .time-input {
+            margin: 10px 0;
+        }
+        input {
+            width: 60px;
+            padding: 5px;
+            margin: 0 5px;
+        }
+        button {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+            background: #e64340;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #aa332f;
+        }
+        #testBtn {
+          background: #bfc235;
+        }
+        #testBtn:hover {
+          background: #a1a324;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- 自定义时间输入区域 -->
+    <div class="time-input">
+        <label>自定义时间：时间格式为24小时制，例如下午1点为13点</label>
+        <input type="number" id="hour" placeholder="小时" min="0" max="23">
+        <input type="number" id="minute" placeholder="分钟" min="0" max="59">
+    </div>
+
+    <!-- 操作按钮 -->
+    <button id="testBtn">功能测试</button>
+    <button id="autoBtn">自动兑换（10:00）</button>
+  
+
+    <!-- 引入JS文件 -->
+    <script src="popup.js"></script>
+</body>
+</html>
